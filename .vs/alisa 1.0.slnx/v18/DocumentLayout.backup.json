@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shxdw\\source\\repos\\alisa 1.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AD569FB-9223-FA6F-EC01-C5F128024854}|Alisa.Backend\\Alisa.Backend.csproj|c:\\users\\shxdw\\source\\repos\\alisa 1.0\\alisa.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AD569FB-9223-FA6F-EC01-C5F128024854}|Alisa.Backend\\Alisa.Backend.csproj|solutionrelative:alisa.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 316,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shxdw\\source\\repos\\alisa 1.0\\Alisa.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Alisa.Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\Shxdw\\source\\repos\\alisa 1.0\\Alisa.Backend\\Program.cs",
+              "RelativeToolTip": "Alisa.Backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T17:02:50.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
